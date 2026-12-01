@@ -1,17 +1,39 @@
 <div align="center">
 
+<h1>🛡️ SECURITY VAULT</h1>
+
+<h2>Generate. Encrypt. Protect.</h2>
+
+<p>
+A browser-based password generator and encrypted 
+credential management application.
+</p>
+
+<p><b>Information & Network Security Project</b></p>
+
+<img src="https://img.shields.io/badge/STATUS-LIVE-22C55E?style=flat-square">
+
+<br><br>
+
 <a href="https://vanishreebs105-hue.github.io/Security-Vault/">
-  <img src="https://img.shields.io/badge/LAUNCH_SECURITY_VAULT-LIVE_DEMO-0F766E?style=for-the-badge&logo=shield&logoColor=white" width="450" alt="Launch Security Vault">
+  <img src="https://img.shields.io/badge/LAUNCH_SECURITY_VAULT-LIVE_DEMO-0F766E?style=for-the-badge&logo=shield&logoColor=white" width="450" alt="Launch Security Vault Live">
 </a>
 
-<h3>Experience the Live Application</h3>
+<h3>Click Above to Explore the Live Application</h3>
 
-<p>Generate • Encrypt • Protect</p>
+<p>Browser-Based • Interactive • No Installation Required</p>
 
-<p>Browser-Based | No Installation Required</p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript">
+<img src="https://img.shields.io/badge/Encryption-172554?style=flat-square">
+<img src="https://img.shields.io/badge/GitHub_Pages-Deployed-22C55E?style=flat-square">
+
+<p><sub>Academic cybersecurity demonstration — use sample credentials only.</sub></p>
 
 </div>
 
+---
 ---
 
 ## 📌 About the Project
