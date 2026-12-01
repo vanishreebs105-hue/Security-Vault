@@ -162,29 +162,3 @@ It is not an independently audited password manager.
 
 
 
-
-<h2>📸 Project Screenshots</h2>
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="login.png" width="400">
-      <p>Secure Login Page</p>
-    </td>
-    <td align="center">
-      <img src="dashboard.png" width="400">
-      <p>Vault Dashboard</p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="generator.png" width="400">
-      <p>Password Generator</p>
-    </td>
-    <td align="center">
-      <img src="vault.png" width="400">
-      <p>Password Manager</p>
-    </td>
-  </tr>
-</table>
-
